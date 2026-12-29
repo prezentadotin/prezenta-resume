@@ -40,8 +40,6 @@ To import from a different Prezenta server, copy `.env.example` to `.env`.
 
 - "Scanner-friendly" means the PDF's text reads back complete and in order. It has not been tested
   against commercial hiring systems, and no tool can promise how each one behaves.
-- Importing by Prezenta username needs an update to prezenta.in that is not live yet. Until then, start
-  from a JSON Resume file or from scratch.
 - The fonts cover Latin, Greek and Cyrillic. The app warns about anything else, such as Tamil or
   Hindi text and emoji.
 - Share links are snapshots. They can't be edited or switched off after you send them.
